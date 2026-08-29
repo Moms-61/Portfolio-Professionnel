@@ -1,0 +1,10 @@
+{
+  "description": "Create a modern, multi-page professional portfolio that showcases skills, projects, and experience, designed for long-term career growth and easy updates.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
